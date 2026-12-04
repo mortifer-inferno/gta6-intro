@@ -63,13 +63,13 @@ Inspired by the unmistakable atmosphere of Vice City:
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+git clone https://github.com/mortifer-inferno/gta6-intro.git
 ```
 
 Enter the project:
 
 ```bash
-cd YOUR-REPOSITORY
+cd gta6-intro
 ```
 
 Open `index.html` in your browser.
